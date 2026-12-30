@@ -1,4 +1,4 @@
-# ðŸ¡ Stayora â€” Discover Stays. Explore Places. Travel Better.
+# 🏡 Stayora — Discover Stays. Explore Places. Travel Better.
 
 Stayora is a full-stack accommodation booking and local tourism platform built using the MERN stack. It allows users to discover accommodations, manage property listings, request bookings, make online payments, explore tourist destinations, and get AI-powered travel assistance.
 
@@ -6,9 +6,9 @@ The platform combines accommodation discovery and travel planning into one appli
 
 ---
 
-## âœ¨ Features
+## ✨ Features
 
-### ðŸ  Accommodation Management
+### 🏠 Accommodation Management
 - Browse accommodation listings.
 - Search listings by title, location, and country.
 - Filter by categories and price range.
@@ -17,14 +17,14 @@ The platform combines accommodation discovery and travel planning into one appli
 - Create, edit, and delete listings.
 - Upload listing images using Cloudinary.
 
-### ðŸ” Authentication & Authorization
+### 🔐 Authentication & Authorization
 - User registration and login.
 - Session-based authentication.
 - Protected routes.
 - Owner-based listing management.
 - Role-based access restrictions.
 
-### ðŸ“… Booking Management
+### 📅 Booking Management
 - Submit accommodation booking requests.
 - Specify check-in and check-out dates.
 - View personal booking history.
@@ -33,7 +33,7 @@ The platform combines accommodation discovery and travel planning into one appli
 - Cancel eligible bookings.
 - Prevent conflicting booking requests.
 
-### ðŸ’³ Online Payments
+### 💳 Online Payments
 - Razorpay payment gateway integration.
 - Test-mode payment checkout.
 - Server-side payment signature verification.
@@ -41,14 +41,14 @@ The platform combines accommodation discovery and travel planning into one appli
 - Booking confirmation after successful payment.
 - Failed payment handling.
 
-### ðŸŒ Tourist Places & Local Discovery
+### 🌍 Tourist Places & Local Discovery
 - Explore tourist destinations.
 - Browse destinations by category.
 - View detailed information about tourist places.
 - Access destination information such as location, description, entry fees, visiting hours, and best visiting season.
 - Admin functionality for managing tourist places.
 
-### ðŸ¤– AI Travel Assistant
+### 🤖 AI Travel Assistant
 - AI-powered travel recommendations using Google Gemini.
 - Get destination suggestions.
 - Discover accommodation options.
@@ -59,7 +59,7 @@ The platform combines accommodation discovery and travel planning into one appli
 
 ---
 
-## ðŸ› ï¸ Technology Stack
+## 🛠️ Technology Stack
 
 | Category | Technologies |
 |---|---|
@@ -77,63 +77,63 @@ The platform combines accommodation discovery and travel planning into one appli
 
 ---
 
-## ðŸ—ï¸ Project Architecture
+## 🏗️ Project Architecture
 
 Stayora follows a separate frontend and backend architecture within a single repository.
 
 ```text
 Stayora/
-â”‚
-â”œâ”€â”€ Frontend/
-â”‚   â”œâ”€â”€ public/
-â”‚   â”œâ”€â”€ src/
-â”‚   â”‚   â”œâ”€â”€ api/
-â”‚   â”‚   â”œâ”€â”€ components/
-â”‚   â”‚   â”œâ”€â”€ pages/
-â”‚   â”‚   â””â”€â”€ ...
-â”‚   â”œâ”€â”€ package.json
-â”‚   â”œâ”€â”€ vite.config.js
-â”‚   â””â”€â”€ .env.example
-â”‚
-â”œâ”€â”€ controllers/
-â”‚   â”œâ”€â”€ booking.js
-â”‚   â”œâ”€â”€ user.js
-â”‚   â”œâ”€â”€ aiController.js
-â”‚   â”œâ”€â”€ touristPlace.js
-â”‚   â””â”€â”€ ...
-â”‚
-â”œâ”€â”€ models/
-â”‚   â”œâ”€â”€ user.js
-â”‚   â”œâ”€â”€ listing.js
-â”‚   â”œâ”€â”€ booking.js
-â”‚   â”œâ”€â”€ payment.js
-â”‚   â”œâ”€â”€ touristPlace.js
-â”‚   â””â”€â”€ ...
-â”‚
-â”œâ”€â”€ routes/
-â”‚   â”œâ”€â”€ user.js
-â”‚   â”œâ”€â”€ listing.js
-â”‚   â”œâ”€â”€ booking.js
-â”‚   â”œâ”€â”€ ai.js
-â”‚   â”œâ”€â”€ touristPlace.js
-â”‚   â””â”€â”€ ...
-â”‚
-â”œâ”€â”€ services/
-â”‚   â””â”€â”€ geminiService.js
-â”‚
-â”œâ”€â”€ middleware.js
-â”œâ”€â”€ index.js
-â”œâ”€â”€ seedTouristPlaces.js
-â”œâ”€â”€ package.json
-â”œâ”€â”€ package-lock.json
-â”œâ”€â”€ .env.example
-â”œâ”€â”€ .gitignore
-â””â”€â”€ README.md
+│
+├── Frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── api/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   └── ...
+│   ├── package.json
+│   ├── vite.config.js
+│   └── .env.example
+│
+├── controllers/
+│   ├── booking.js
+│   ├── user.js
+│   ├── aiController.js
+│   ├── touristPlace.js
+│   └── ...
+│
+├── models/
+│   ├── user.js
+│   ├── listing.js
+│   ├── booking.js
+│   ├── payment.js
+│   ├── touristPlace.js
+│   └── ...
+│
+├── routes/
+│   ├── user.js
+│   ├── listing.js
+│   ├── booking.js
+│   ├── ai.js
+│   ├── touristPlace.js
+│   └── ...
+│
+├── services/
+│   └── geminiService.js
+│
+├── middleware.js
+├── index.js
+├── seedTouristPlaces.js
+├── package.json
+├── package-lock.json
+├── .env.example
+├── .gitignore
+└── README.md
 ```
 
 ---
 
-## âš™ï¸ Getting Started
+## ⚙️ Getting Started
 
 Follow these instructions to run Stayora locally.
 
@@ -236,7 +236,7 @@ Open the frontend URL in your browser to use Stayora.
 
 ---
 
-## ðŸ”Œ Important API Routes
+## 🔌 Important API Routes
 
 | Method | Endpoint | Purpose |
 |---|---|---|
@@ -256,7 +256,7 @@ Refer to the corresponding files inside `routes/` for individual route definitio
 
 ---
 
-## ðŸ”’ Security Considerations
+## 🔒 Security Considerations
 
 - Environment variables are used for sensitive credentials.
 - Authentication middleware protects restricted routes.
@@ -269,7 +269,7 @@ Refer to the corresponding files inside `routes/` for individual route definitio
 
 ---
 
-## ðŸ’³ Payment Testing
+## 💳 Payment Testing
 
 Stayora integrates Razorpay in test mode.
 
@@ -279,7 +279,7 @@ No real payment should be made during test-mode development.
 
 ---
 
-## ðŸš€ Future Improvements
+## 🚀 Future Improvements
 
 Potential areas for further development:
 
@@ -291,7 +291,7 @@ Potential areas for further development:
 
 ---
 
-## ðŸ‘¨â€ðŸ’» Author
+## 👨‍💻 Author
 
 **Raghava**
 
@@ -301,4 +301,4 @@ Project Repository: [Stayora](https://github.com/Raghava-bot/Stayora)
 
 ---
 
-â­ If you find this project interesting, consider giving the repository a star!
+⭐ If you find this project interesting, consider giving the repository a star!
